@@ -1,0 +1,1513 @@
+MiniGPT realistic compact corpus - validation split
+
+This validation corpus follows the same general distribution as the train split, but it contains separately generated examples. Do not train on this file. Use it to estimate whether the model learns reusable patterns instead of only memorizing the training text.
+
+
+<exemple 2601 | type: resume>
+Texte source: Jules voulait corriger une erreur. Dans le appartement, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Jules a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2602 | type: style>
+Consigne: Redige un message simple pour donner un retour.
+Reponse: Bonjour, je vous ecris pour donner un retour. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2603 | type: procedure>
+Objectif: corriger un bug.
+Methode: 1. verifier les contraintes. 2. relire avec un objectif precis. 3. definir le resultat attendu. 4. corriger une chose a la fois. 5. demander un retour court.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2604 | type: resume>
+Texte source: Noe voulait organiser ses notes. Dans le salle de classe, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Noe a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2605 | type: reformulation>
+Phrase initiale: Le message est trop long et manque de structure.
+Version plus claire: Le message est dense; il gagnerait a etre separe en idees courtes.
+
+<exemple 2606 | type: style>
+Consigne: Redige un message calme pour donner un retour.
+Reponse: Bonjour, je vous ecris pour donner un retour. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2607 | type: question reponse>
+Question: Comment rendre une explication meilleure ?
+Reponse: Utiliser des phrases courtes, definir les termes, donner un exemple et indiquer les limites.
+
+<exemple 2608 | type: reformulation>
+Phrase initiale: Le planning est ambitieux et doit etre reduit.
+Version plus claire: Le planning est ambitieux et doit etre ajuste pour rester realiste.
+
+<exemple 2609 | type: style>
+Consigne: Redige un message poli pour proposer une reunion.
+Reponse: Bonjour, je vous ecris pour proposer une reunion. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2610 | type: explication>
+Sujet: la validation.
+La validation sert a verifier un resultat sur des exemples non utilises pour construire la solution. On peut le voir comme un brouillon avant un texte final. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2611 | type: explication>
+Sujet: la precision.
+La precision reduit l ambiguite. Elle permet a deux personnes de parler du meme probleme sans deviner. On peut le voir comme une liste de courses avant le magasin. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2612 | type: planification>
+Situation: Noe doit planifier sa journee avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2613 | type: resume>
+Texte source: Lea voulait corriger une erreur. Dans le bureau calme, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Lea a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2614 | type: planification>
+Situation: Samir doit apprendre une methode avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2615 | type: procedure>
+Objectif: comparer deux methodes.
+Methode: 1. supprimer les details secondaires. 2. faire un premier brouillon. 3. verifier les contraintes. 4. corriger une chose a la fois. 5. rassembler les informations utiles.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2616 | type: reformulation>
+Phrase initiale: Le message est trop long et manque de structure.
+Version plus claire: Le message est dense; il gagnerait a etre separe en idees courtes.
+
+<exemple 2617 | type: reformulation>
+Phrase initiale: La decision doit etre expliquee avec des criteres simples.
+Version plus claire: La decision sera plus solide si elle repose sur trois criteres explicites.
+
+<exemple 2618 | type: procedure>
+Objectif: comparer deux methodes.
+Methode: 1. demander un retour court. 2. faire un premier brouillon. 3. definir le resultat attendu. 4. rassembler les informations utiles. 5. noter la prochaine action.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2619 | type: question reponse>
+Question: Pourquoi commencer petit ?
+Reponse: Parce qu un petit systeme est plus facile a comprendre, a corriger et a faire tourner sur CPU.
+
+<exemple 2620 | type: planification>
+Situation: Camille doit corriger une erreur avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2621 | type: style>
+Consigne: Redige un message direct pour donner un retour.
+Reponse: Bonjour, je vous ecris pour donner un retour. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2622 | type: recit court>
+Dans la jardin public, Adam posa son cle USB sur la table. Son objectif etait de preparer un exposé, mais le temps manquait. Au lieu de tout refaire, Adam a relu ses notes. Cette decision a change le rythme du travail. Le travail est devenu plus clair.
+
+<exemple 2623 | type: procedure>
+Objectif: resumer un chapitre.
+Methode: 1. rassembler les informations utiles. 2. verifier les contraintes. 3. noter la prochaine action. 4. relire avec un objectif precis. 5. corriger une chose a la fois.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2624 | type: recit court>
+Dans la atelier, Nora posa son ticket sur la table. Son objectif etait de resumer un texte, mais le temps manquait. Au lieu de tout refaire, Nora a pose une question simple. Cette decision a change le rythme du travail. La solution n etait pas parfaite, mais elle etait defendable.
+
+<exemple 2625 | type: planification>
+Situation: Eliott doit organiser ses notes avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2626 | type: reformulation>
+Phrase initiale: Le resultat semble correct mais il faut verifier les donnees.
+Version plus claire: Le resultat semble correct mais la prochaine etape consiste a controler les donnees.
+
+<exemple 2627 | type: planification>
+Situation: Lea doit comprendre un probleme avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2628 | type: recit court>
+Dans la laboratoire, Ines posa son ordinateur sur la table. Son objectif etait de preparer un exposé, mais le temps manquait. Au lieu de tout refaire, Ines a relu ses notes. Cette decision a change le rythme du travail. Le resultat final etait simple et propre.
+
+<exemple 2629 | type: reformulation>
+Phrase initiale: Le message est trop long et manque de structure.
+Version plus claire: Le message est dense; il gagnerait a etre separe en idees courtes.
+
+<exemple 2630 | type: style>
+Consigne: Redige un message chaleureux pour annoncer un retard.
+Reponse: Bonjour, je vous ecris pour annoncer un retard. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2631 | type: recit court>
+Dans la bibliotheque, Noe posa son sac sur la table. Son objectif etait de planifier sa journee, mais la premiere idee semblait trop large. Au lieu de tout refaire, Noe a pose une question simple. Cette decision a change le rythme du travail. La prochaine etape est apparue naturellement.
+
+<exemple 2632 | type: reformulation>
+Phrase initiale: La decision doit etre expliquee avec des criteres simples.
+Version plus claire: La decision sera plus solide si elle repose sur trois criteres explicites.
+
+<exemple 2633 | type: question reponse>
+Question: Comment rendre une explication meilleure ?
+Reponse: Utiliser des phrases courtes, definir les termes, donner un exemple et indiquer les limites.
+
+<exemple 2634 | type: dialogue>
+Nina: Je dois envoyer un mail pour demander un delai.
+Mila: Explique la raison brièvement, propose une nouvelle date, et remercie la personne.
+Nina: Et si je n ai pas assez de temps ?
+Mila: Note ta decision avant de changer de methode.
+Nina: Donc je dois rendre la situation plus concrete.
+Mila: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2635 | type: dialogue>
+Tom: Je dois envoyer un mail pour demander un delai.
+Samir: Explique la raison brièvement, propose une nouvelle date, et remercie la personne.
+Tom: Et si je n ai pas assez de temps ?
+Samir: Si tu bloques, explique le probleme a voix haute.
+Tom: Donc je dois rendre la situation plus concrete.
+Samir: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2636 | type: dialogue>
+Jules: Je dois envoyer un mail pour demander un delai.
+Eliott: Explique la raison brièvement, propose une nouvelle date, et remercie la personne.
+Jules: Et si je n ai pas assez de temps ?
+Eliott: Commence par le plus petit test possible.
+Jules: Donc je dois rendre la situation plus concrete.
+Eliott: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2637 | type: raisonnement simple>
+Probleme: Une personne lit 4 pages le matin et 4 pages le soir pendant 7 jours.
+Raisonnement: Chaque jour, elle lit 8 pages. En 7 jours, elle lit 56 pages.
+Reponse: 56 pages.
+
+<exemple 2638 | type: style>
+Consigne: Redige un message professionnel pour refuser poliment.
+Reponse: Bonjour, je vous ecris pour refuser poliment. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2639 | type: procedure>
+Objectif: presenter une idee.
+Methode: 1. demander un retour court. 2. supprimer les details secondaires. 3. relire avec un objectif precis. 4. noter la prochaine action. 5. corriger une chose a la fois.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2640 | type: raisonnement simple>
+Probleme: Une personne lit 6 pages le matin et 7 pages le soir pendant 2 jours.
+Raisonnement: Chaque jour, elle lit 13 pages. En 2 jours, elle lit 26 pages.
+Reponse: 26 pages.
+
+<exemple 2641 | type: reformulation>
+Phrase initiale: La premiere version fonctionne, pourtant elle reste difficile a relire.
+Version plus claire: La premiere version fonctionne, mais une simplification rendra le code plus maintenable.
+
+<exemple 2642 | type: resume>
+Texte source: Ines voulait preparer un exposé. Dans le atelier, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Ines a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2643 | type: procedure>
+Objectif: comparer deux methodes.
+Methode: 1. supprimer les details secondaires. 2. relire avec un objectif precis. 3. rassembler les informations utiles. 4. faire un premier brouillon. 5. corriger une chose a la fois.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2644 | type: planification>
+Situation: Mila doit corriger une erreur avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2645 | type: raisonnement simple>
+Probleme: Une personne lit 8 pages le matin et 6 pages le soir pendant 3 jours.
+Raisonnement: Chaque jour, elle lit 14 pages. En 3 jours, elle lit 42 pages.
+Reponse: 42 pages.
+
+<exemple 2646 | type: dialogue>
+Amina: Je ne comprends pas pourquoi mon programme donne une erreur.
+Mila: Lis le message d erreur, isole la ligne concerne, puis teste un exemple minimal.
+Amina: Et si je n ai pas assez de temps ?
+Mila: Garde une trace de ce que tu as essaye.
+Amina: Donc je dois rendre la situation plus concrete.
+Mila: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2647 | type: resume>
+Texte source: Amina voulait planifier sa journee. Dans le bureau calme, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Amina a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2648 | type: planification>
+Situation: Sofia doit comparer deux options avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2649 | type: resume>
+Texte source: Lea voulait planifier sa journee. Dans le gare, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Lea a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2650 | type: question reponse>
+Question: Pourquoi noter les experiences ?
+Reponse: Sans notes, il devient difficile de savoir quel changement a produit quel resultat.
+
+<exemple 2651 | type: planification>
+Situation: Nina doit terminer un devoir avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2652 | type: style>
+Consigne: Redige un message poli pour proposer une reunion.
+Reponse: Bonjour, je vous ecris pour proposer une reunion. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2653 | type: dialogue>
+Sofia: Je repousse toujours la meme tache.
+Ines: Reduis la tache a une premiere action de dix minutes et commence par celle-ci.
+Sofia: Et si je n ai pas assez de temps ?
+Ines: Note ta decision avant de changer de methode.
+Sofia: Donc je dois rendre la situation plus concrete.
+Ines: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2654 | type: dialogue>
+Noe: Je dois envoyer un mail pour demander un delai.
+Samir: Explique la raison brièvement, propose une nouvelle date, et remercie la personne.
+Noe: Et si je n ai pas assez de temps ?
+Samir: Note ta decision avant de changer de methode.
+Noe: Donc je dois rendre la situation plus concrete.
+Samir: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2655 | type: recit court>
+Dans la laboratoire, Jules posa son tableau blanc sur la table. Son objectif etait de organiser ses notes, mais le temps manquait. Au lieu de tout refaire, Jules a relu ses notes. Cette decision a change le rythme du travail. La prochaine etape est apparue naturellement.
+
+<exemple 2656 | type: resume>
+Texte source: Lea voulait apprendre une methode. Dans le salle de classe, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Lea a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2657 | type: procedure>
+Objectif: comparer deux methodes.
+Methode: 1. noter la prochaine action. 2. demander un retour court. 3. rassembler les informations utiles. 4. corriger une chose a la fois. 5. relire avec un objectif precis.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2658 | type: recit court>
+Dans la atelier, Lea posa son lampe sur la table. Son objectif etait de planifier sa journee, mais le temps manquait. Au lieu de tout refaire, Lea a compare deux solutions. Cette decision a change le rythme du travail. La prochaine etape est apparue naturellement.
+
+<exemple 2659 | type: recit court>
+Dans la studio, Adam posa son ordinateur sur la table. Son objectif etait de apprendre une methode, mais le plan initial etait fragile. Au lieu de tout refaire, Adam a pose une question simple. Cette decision a change le rythme du travail. Le travail est devenu plus clair.
+
+<exemple 2660 | type: procedure>
+Objectif: preparer une revision.
+Methode: 1. supprimer les details secondaires. 2. rassembler les informations utiles. 3. corriger une chose a la fois. 4. definir le resultat attendu. 5. relire avec un objectif precis.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2661 | type: raisonnement simple>
+Probleme: Une personne lit 8 pages le matin et 4 pages le soir pendant 3 jours.
+Raisonnement: Chaque jour, elle lit 12 pages. En 3 jours, elle lit 36 pages.
+Reponse: 36 pages.
+
+<exemple 2662 | type: planification>
+Situation: Lea doit terminer un devoir avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2663 | type: reformulation>
+Phrase initiale: La premiere version fonctionne, pourtant elle reste difficile a relire.
+Version plus claire: La premiere version fonctionne, mais une simplification rendra le code plus maintenable.
+
+<exemple 2664 | type: question reponse>
+Question: Comment rendre une explication meilleure ?
+Reponse: Utiliser des phrases courtes, definir les termes, donner un exemple et indiquer les limites.
+
+<exemple 2665 | type: resume>
+Texte source: Eliott voulait ecrire un message clair. Dans le bibliotheque, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Eliott a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2666 | type: dialogue>
+Lea: Je veux mieux apprendre un concept technique.
+Nora: Explique-le avec tes mots, code un exemple simple, puis note ce qui reste flou.
+Lea: Et si je n ai pas assez de temps ?
+Nora: Commence par le plus petit test possible.
+Lea: Donc je dois rendre la situation plus concrete.
+Nora: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2667 | type: raisonnement simple>
+Probleme: Une personne lit 4 pages le matin et 10 pages le soir pendant 3 jours.
+Raisonnement: Chaque jour, elle lit 14 pages. En 3 jours, elle lit 42 pages.
+Reponse: 42 pages.
+
+<exemple 2668 | type: recit court>
+Dans la jardin public, Camille posa son tableau blanc sur la table. Son objectif etait de terminer un devoir, mais un detail ne collait pas. Au lieu de tout refaire, Camille a recommence avec un exemple plus petit. Cette decision a change le rythme du travail. Le resultat final etait simple et propre.
+
+<exemple 2669 | type: reformulation>
+Phrase initiale: La decision doit etre expliquee avec des criteres simples.
+Version plus claire: La decision sera plus solide si elle repose sur trois criteres explicites.
+
+<exemple 2670 | type: question reponse>
+Question: Pourquoi commencer petit ?
+Reponse: Parce qu un petit systeme est plus facile a comprendre, a corriger et a faire tourner sur CPU.
+
+<exemple 2671 | type: reformulation>
+Phrase initiale: Le message est trop long et manque de structure.
+Version plus claire: Le message est dense; il gagnerait a etre separe en idees courtes.
+
+<exemple 2672 | type: style>
+Consigne: Redige un message chaleureux pour annoncer un retard.
+Reponse: Bonjour, je vous ecris pour annoncer un retard. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2673 | type: explication>
+Sujet: la precision.
+La precision reduit l ambiguite. Elle permet a deux personnes de parler du meme probleme sans deviner. On peut le voir comme un plan avant un trajet. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2674 | type: explication>
+Sujet: la precision.
+La precision reduit l ambiguite. Elle permet a deux personnes de parler du meme probleme sans deviner. On peut le voir comme une liste de courses avant le magasin. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2675 | type: style>
+Consigne: Redige un message calme pour donner un retour.
+Reponse: Bonjour, je vous ecris pour donner un retour. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2676 | type: planification>
+Situation: Nina doit resumer un texte avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2677 | type: question reponse>
+Question: Quand arreter une experience ?
+Reponse: Quand elle ne repond plus a la question posee ou quand son cout depasse son utilite.
+
+<exemple 2678 | type: question reponse>
+Question: Pourquoi commencer petit ?
+Reponse: Parce qu un petit systeme est plus facile a comprendre, a corriger et a faire tourner sur CPU.
+
+<exemple 2679 | type: recit court>
+Dans la jardin public, Jules posa son sac sur la table. Son objectif etait de ecrire un message clair, mais le temps manquait. Au lieu de tout refaire, Jules a relu ses notes. Cette decision a change le rythme du travail. Le travail est devenu plus clair.
+
+<exemple 2680 | type: resume>
+Texte source: Amina voulait comprendre un probleme. Dans le bibliotheque, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Amina a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2681 | type: reformulation>
+Phrase initiale: La decision doit etre expliquee avec des criteres simples.
+Version plus claire: La decision sera plus solide si elle repose sur trois criteres explicites.
+
+<exemple 2682 | type: style>
+Consigne: Redige un message calme pour demander de l aide.
+Reponse: Bonjour, je vous ecris pour demander de l aide. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2683 | type: explication>
+Sujet: la memoire.
+La memoire garde temporairement les informations utiles. Elle aide a relier une action presente a un contexte precedent. On peut le voir comme un brouillon avant un texte final. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2684 | type: explication>
+Sujet: une hypothese.
+Une hypothese est une proposition que l on accepte provisoirement pour la tester. Elle doit pouvoir etre contredite par les faits. On peut le voir comme un plan avant un trajet. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2685 | type: explication>
+Sujet: un compromis.
+Un compromis choisit un equilibre entre plusieurs contraintes. Il ne donne pas tout, mais il rend une decision possible. On peut le voir comme un plan avant un trajet. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2686 | type: raisonnement simple>
+Probleme: Une personne lit 11 pages le matin et 2 pages le soir pendant 8 jours.
+Raisonnement: Chaque jour, elle lit 13 pages. En 8 jours, elle lit 104 pages.
+Reponse: 104 pages.
+
+<exemple 2687 | type: recit court>
+Dans la appartement, Yanis posa son ordinateur sur la table. Son objectif etait de ecrire un message clair, mais le temps manquait. Au lieu de tout refaire, Yanis a decoupe la tache en trois parties. Cette decision a change le rythme du travail. La prochaine etape est apparue naturellement.
+
+<exemple 2688 | type: question reponse>
+Question: Pourquoi noter les experiences ?
+Reponse: Sans notes, il devient difficile de savoir quel changement a produit quel resultat.
+
+<exemple 2689 | type: explication>
+Sujet: la validation.
+La validation sert a verifier un resultat sur des exemples non utilises pour construire la solution. On peut le voir comme une carte qui simplifie un territoire. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2690 | type: resume>
+Texte source: Lea voulait resumer un texte. Dans le atelier, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Lea a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2691 | type: question reponse>
+Question: Comment rendre une explication meilleure ?
+Reponse: Utiliser des phrases courtes, definir les termes, donner un exemple et indiquer les limites.
+
+<exemple 2692 | type: style>
+Consigne: Redige un message calme pour refuser poliment.
+Reponse: Bonjour, je vous ecris pour refuser poliment. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2693 | type: procedure>
+Objectif: ecrire un email.
+Methode: 1. demander un retour court. 2. corriger une chose a la fois. 3. verifier les contraintes. 4. definir le resultat attendu. 5. supprimer les details secondaires.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2694 | type: procedure>
+Objectif: resumer un chapitre.
+Methode: 1. corriger une chose a la fois. 2. rassembler les informations utiles. 3. relire avec un objectif precis. 4. definir le resultat attendu. 5. noter la prochaine action.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2695 | type: explication>
+Sujet: un algorithme.
+Un algorithme est une suite d instructions qui transforme une entree en sortie. Sa qualite depend de sa clarte et de ses limites. On peut le voir comme une liste de courses avant le magasin. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2696 | type: style>
+Consigne: Redige un message professionnel pour proposer une reunion.
+Reponse: Bonjour, je vous ecris pour proposer une reunion. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2697 | type: procedure>
+Objectif: preparer une revision.
+Methode: 1. verifier les contraintes. 2. relire avec un objectif precis. 3. noter la prochaine action. 4. faire un premier brouillon. 5. definir le resultat attendu.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2698 | type: question reponse>
+Question: Pourquoi commencer petit ?
+Reponse: Parce qu un petit systeme est plus facile a comprendre, a corriger et a faire tourner sur CPU.
+
+<exemple 2699 | type: explication>
+Sujet: la patience.
+La patience consiste a avancer sans confondre lenteur et echec. Elle transforme un obstacle en suite de petites etapes. On peut le voir comme une liste de courses avant le magasin. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2700 | type: raisonnement simple>
+Probleme: Une personne lit 12 pages le matin et 9 pages le soir pendant 2 jours.
+Raisonnement: Chaque jour, elle lit 21 pages. En 2 jours, elle lit 42 pages.
+Reponse: 42 pages.
+
+<exemple 2701 | type: recit court>
+Dans la salle de classe, Lea posa son ticket sur la table. Son objectif etait de corriger une erreur, mais la premiere idee semblait trop large. Au lieu de tout refaire, Lea a relu ses notes. Cette decision a change le rythme du travail. Le probleme semblait moins lourd.
+
+<exemple 2702 | type: resume>
+Texte source: Samir voulait organiser ses notes. Dans le salle de classe, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Samir a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2703 | type: dialogue>
+Ines: Je dois choisir entre deux idees de projet.
+Tom: Compare le temps disponible, les donnees necessaires, le niveau de risque et ce que tu veux apprendre.
+Ines: Et si je n ai pas assez de temps ?
+Tom: Si tu bloques, explique le probleme a voix haute.
+Ines: Donc je dois rendre la situation plus concrete.
+Tom: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2704 | type: dialogue>
+Mila: Je veux mieux apprendre un concept technique.
+Nina: Explique-le avec tes mots, code un exemple simple, puis note ce qui reste flou.
+Mila: Et si je n ai pas assez de temps ?
+Nina: Garde une trace de ce que tu as essaye.
+Mila: Donc je dois rendre la situation plus concrete.
+Nina: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2705 | type: reformulation>
+Phrase initiale: La premiere version fonctionne, pourtant elle reste difficile a relire.
+Version plus claire: La premiere version fonctionne, mais une simplification rendra le code plus maintenable.
+
+<exemple 2706 | type: reformulation>
+Phrase initiale: La premiere version fonctionne, pourtant elle reste difficile a relire.
+Version plus claire: La premiere version fonctionne, mais une simplification rendra le code plus maintenable.
+
+<exemple 2707 | type: procedure>
+Objectif: ecrire un email.
+Methode: 1. corriger une chose a la fois. 2. definir le resultat attendu. 3. supprimer les details secondaires. 4. demander un retour court. 5. faire un premier brouillon.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2708 | type: question reponse>
+Question: Quand arreter une experience ?
+Reponse: Quand elle ne repond plus a la question posee ou quand son cout depasse son utilite.
+
+<exemple 2709 | type: raisonnement simple>
+Probleme: Une personne lit 12 pages le matin et 4 pages le soir pendant 8 jours.
+Raisonnement: Chaque jour, elle lit 16 pages. En 8 jours, elle lit 128 pages.
+Reponse: 128 pages.
+
+<exemple 2710 | type: resume>
+Texte source: Amina voulait corriger une erreur. Dans le appartement, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Amina a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2711 | type: question reponse>
+Question: Pourquoi noter les experiences ?
+Reponse: Sans notes, il devient difficile de savoir quel changement a produit quel resultat.
+
+<exemple 2712 | type: planification>
+Situation: Ines doit preparer un exposé avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2713 | type: raisonnement simple>
+Probleme: Une personne lit 12 pages le matin et 2 pages le soir pendant 4 jours.
+Raisonnement: Chaque jour, elle lit 14 pages. En 4 jours, elle lit 56 pages.
+Reponse: 56 pages.
+
+<exemple 2714 | type: style>
+Consigne: Redige un message clair pour annoncer un retard.
+Reponse: Bonjour, je vous ecris pour annoncer un retard. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2715 | type: dialogue>
+Tom: Je ne comprends pas pourquoi mon programme donne une erreur.
+Iris: Lis le message d erreur, isole la ligne concerne, puis teste un exemple minimal.
+Tom: Et si je n ai pas assez de temps ?
+Iris: Garde une trace de ce que tu as essaye.
+Tom: Donc je dois rendre la situation plus concrete.
+Iris: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2716 | type: dialogue>
+Noe: Je veux resumer un article.
+Iris: Identifie la these, les arguments principaux, les limites et la conclusion.
+Noe: Et si je n ai pas assez de temps ?
+Iris: Commence par le plus petit test possible.
+Noe: Donc je dois rendre la situation plus concrete.
+Iris: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2717 | type: resume>
+Texte source: Eliott voulait terminer un devoir. Dans le bureau calme, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Eliott a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2718 | type: planification>
+Situation: Adam doit corriger une erreur avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2719 | type: procedure>
+Objectif: presenter une idee.
+Methode: 1. rassembler les informations utiles. 2. demander un retour court. 3. corriger une chose a la fois. 4. faire un premier brouillon. 5. noter la prochaine action.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2720 | type: question reponse>
+Question: Que faire si la loss ne baisse pas ?
+Reponse: Verifier les donnees, le decalage des cibles, le learning rate et les formes de tenseurs.
+
+<exemple 2721 | type: dialogue>
+Amina: Je repousse toujours la meme tache.
+Samir: Reduis la tache a une premiere action de dix minutes et commence par celle-ci.
+Amina: Et si je n ai pas assez de temps ?
+Samir: Garde une trace de ce que tu as essaye.
+Amina: Donc je dois rendre la situation plus concrete.
+Samir: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2722 | type: explication>
+Sujet: l apprentissage.
+L apprentissage transforme des essais, des erreurs et des corrections en competence plus stable. On peut le voir comme un plan avant un trajet. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2723 | type: reformulation>
+Phrase initiale: La premiere version fonctionne, pourtant elle reste difficile a relire.
+Version plus claire: La premiere version fonctionne, mais une simplification rendra le code plus maintenable.
+
+<exemple 2724 | type: recit court>
+Dans la bureau calme, Lea posa son lampe sur la table. Son objectif etait de comprendre un probleme, mais un detail ne collait pas. Au lieu de tout refaire, Lea a recommence avec un exemple plus petit. Cette decision a change le rythme du travail. Le travail est devenu plus clair.
+
+<exemple 2725 | type: raisonnement simple>
+Probleme: Une personne lit 8 pages le matin et 2 pages le soir pendant 6 jours.
+Raisonnement: Chaque jour, elle lit 10 pages. En 6 jours, elle lit 60 pages.
+Reponse: 60 pages.
+
+<exemple 2726 | type: question reponse>
+Question: Que signifie overfitting ?
+Reponse: Le modele memorise trop les donnees d entrainement et generalise mal.
+
+<exemple 2727 | type: explication>
+Sujet: la memoire.
+La memoire garde temporairement les informations utiles. Elle aide a relier une action presente a un contexte precedent. On peut le voir comme une liste de courses avant le magasin. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2728 | type: recit court>
+Dans la salle de classe, Sofia posa son telephone sur la table. Son objectif etait de organiser ses notes, mais le temps manquait. Au lieu de tout refaire, Sofia a pose une question simple. Cette decision a change le rythme du travail. Le travail est devenu plus clair.
+
+<exemple 2729 | type: reformulation>
+Phrase initiale: La premiere version fonctionne, pourtant elle reste difficile a relire.
+Version plus claire: La premiere version fonctionne, mais une simplification rendra le code plus maintenable.
+
+<exemple 2730 | type: dialogue>
+Tom: Je veux mieux apprendre un concept technique.
+Sofia: Explique-le avec tes mots, code un exemple simple, puis note ce qui reste flou.
+Tom: Et si je n ai pas assez de temps ?
+Sofia: Garde une trace de ce que tu as essaye.
+Tom: Donc je dois rendre la situation plus concrete.
+Sofia: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2731 | type: question reponse>
+Question: Pourquoi noter les experiences ?
+Reponse: Sans notes, il devient difficile de savoir quel changement a produit quel resultat.
+
+<exemple 2732 | type: explication>
+Sujet: un compromis.
+Un compromis choisit un equilibre entre plusieurs contraintes. Il ne donne pas tout, mais il rend une decision possible. On peut le voir comme une liste de courses avant le magasin. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2733 | type: recit court>
+Dans la jardin public, Mila posa son livre sur la table. Son objectif etait de ecrire un message clair, mais une consigne etait floue. Au lieu de tout refaire, Mila a pose une question simple. Cette decision a change le rythme du travail. La prochaine etape est apparue naturellement.
+
+<exemple 2734 | type: question reponse>
+Question: Que signifie overfitting ?
+Reponse: Le modele memorise trop les donnees d entrainement et generalise mal.
+
+<exemple 2735 | type: planification>
+Situation: Samir doit planifier sa journee avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2736 | type: resume>
+Texte source: Camille voulait terminer un devoir. Dans le bibliotheque, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Camille a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2737 | type: raisonnement simple>
+Probleme: Une personne lit 5 pages le matin et 3 pages le soir pendant 3 jours.
+Raisonnement: Chaque jour, elle lit 8 pages. En 3 jours, elle lit 24 pages.
+Reponse: 24 pages.
+
+<exemple 2738 | type: resume>
+Texte source: Amina voulait organiser ses notes. Dans le bibliotheque, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Amina a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2739 | type: planification>
+Situation: Lea doit apprendre une methode avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2740 | type: resume>
+Texte source: Adam voulait ecrire un message clair. Dans le jardin public, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Adam a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2741 | type: style>
+Consigne: Redige un message clair pour proposer une reunion.
+Reponse: Bonjour, je vous ecris pour proposer une reunion. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2742 | type: procedure>
+Objectif: presenter une idee.
+Methode: 1. corriger une chose a la fois. 2. rassembler les informations utiles. 3. definir le resultat attendu. 4. noter la prochaine action. 5. relire avec un objectif precis.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2743 | type: question reponse>
+Question: Comment rendre une explication meilleure ?
+Reponse: Utiliser des phrases courtes, definir les termes, donner un exemple et indiquer les limites.
+
+<exemple 2744 | type: style>
+Consigne: Redige un message direct pour refuser poliment.
+Reponse: Bonjour, je vous ecris pour refuser poliment. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2745 | type: question reponse>
+Question: Pourquoi commencer petit ?
+Reponse: Parce qu un petit systeme est plus facile a comprendre, a corriger et a faire tourner sur CPU.
+
+<exemple 2746 | type: resume>
+Texte source: Iris voulait comparer deux options. Dans le gare, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Iris a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2747 | type: recit court>
+Dans la appartement, Jules posa son carnet sur la table. Son objectif etait de ecrire un message clair, mais un detail ne collait pas. Au lieu de tout refaire, Jules a recommence avec un exemple plus petit. Cette decision a change le rythme du travail. Le travail est devenu plus clair.
+
+<exemple 2748 | type: planification>
+Situation: Eliott doit planifier sa journee avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2749 | type: question reponse>
+Question: Que faire si la loss ne baisse pas ?
+Reponse: Verifier les donnees, le decalage des cibles, le learning rate et les formes de tenseurs.
+
+<exemple 2750 | type: resume>
+Texte source: Sofia voulait resumer un texte. Dans le laboratoire, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Sofia a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2751 | type: dialogue>
+Samir: Je veux resumer un article.
+Noe: Identifie la these, les arguments principaux, les limites et la conclusion.
+Samir: Et si je n ai pas assez de temps ?
+Noe: Si tu bloques, explique le probleme a voix haute.
+Samir: Donc je dois rendre la situation plus concrete.
+Noe: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2752 | type: procedure>
+Objectif: organiser un dossier.
+Methode: 1. supprimer les details secondaires. 2. demander un retour court. 3. faire un premier brouillon. 4. noter la prochaine action. 5. corriger une chose a la fois.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2753 | type: reformulation>
+Phrase initiale: Le planning est ambitieux et doit etre reduit.
+Version plus claire: Le planning est ambitieux et doit etre ajuste pour rester realiste.
+
+<exemple 2754 | type: dialogue>
+Mila: Je dois envoyer un mail pour demander un delai.
+Camille: Explique la raison brièvement, propose une nouvelle date, et remercie la personne.
+Mila: Et si je n ai pas assez de temps ?
+Camille: Commence par le plus petit test possible.
+Mila: Donc je dois rendre la situation plus concrete.
+Camille: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2755 | type: recit court>
+Dans la atelier, Sofia posa son tableau blanc sur la table. Son objectif etait de comparer deux options, mais le plan initial etait fragile. Au lieu de tout refaire, Sofia a relu ses notes. Cette decision a change le rythme du travail. Le probleme semblait moins lourd.
+
+<exemple 2756 | type: style>
+Consigne: Redige un message clair pour donner un retour.
+Reponse: Bonjour, je vous ecris pour donner un retour. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2757 | type: reformulation>
+Phrase initiale: La premiere version fonctionne, pourtant elle reste difficile a relire.
+Version plus claire: La premiere version fonctionne, mais une simplification rendra le code plus maintenable.
+
+<exemple 2758 | type: explication>
+Sujet: une hypothese.
+Une hypothese est une proposition que l on accepte provisoirement pour la tester. Elle doit pouvoir etre contredite par les faits. On peut le voir comme une carte qui simplifie un territoire. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2759 | type: style>
+Consigne: Redige un message chaleureux pour demander de l aide.
+Reponse: Bonjour, je vous ecris pour demander de l aide. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2760 | type: explication>
+Sujet: l apprentissage.
+L apprentissage transforme des essais, des erreurs et des corrections en competence plus stable. On peut le voir comme un plan avant un trajet. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2761 | type: resume>
+Texte source: Eliott voulait planifier sa journee. Dans le jardin public, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Eliott a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2762 | type: recit court>
+Dans la gare, Jules posa son ticket sur la table. Son objectif etait de ecrire un message clair, mais un detail ne collait pas. Au lieu de tout refaire, Jules a decoupe la tache en trois parties. Cette decision a change le rythme du travail. La prochaine etape est apparue naturellement.
+
+<exemple 2763 | type: question reponse>
+Question: Comment rendre une explication meilleure ?
+Reponse: Utiliser des phrases courtes, definir les termes, donner un exemple et indiquer les limites.
+
+<exemple 2764 | type: explication>
+Sujet: la memoire.
+La memoire garde temporairement les informations utiles. Elle aide a relier une action presente a un contexte precedent. On peut le voir comme une carte qui simplifie un territoire. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2765 | type: recit court>
+Dans la bibliotheque, Nora posa son lampe sur la table. Son objectif etait de resumer un texte, mais le plan initial etait fragile. Au lieu de tout refaire, Nora a recommence avec un exemple plus petit. Cette decision a change le rythme du travail. La prochaine etape est apparue naturellement.
+
+<exemple 2766 | type: resume>
+Texte source: Samir voulait planifier sa journee. Dans le studio, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Samir a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2767 | type: explication>
+Sujet: la precision.
+La precision reduit l ambiguite. Elle permet a deux personnes de parler du meme probleme sans deviner. On peut le voir comme une liste de courses avant le magasin. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2768 | type: raisonnement simple>
+Probleme: Une personne lit 12 pages le matin et 8 pages le soir pendant 1 jours.
+Raisonnement: Chaque jour, elle lit 20 pages. En 1 jours, elle lit 20 pages.
+Reponse: 20 pages.
+
+<exemple 2769 | type: raisonnement simple>
+Probleme: Une personne lit 8 pages le matin et 4 pages le soir pendant 7 jours.
+Raisonnement: Chaque jour, elle lit 12 pages. En 7 jours, elle lit 84 pages.
+Reponse: 84 pages.
+
+<exemple 2770 | type: procedure>
+Objectif: corriger un bug.
+Methode: 1. relire avec un objectif precis. 2. supprimer les details secondaires. 3. faire un premier brouillon. 4. rassembler les informations utiles. 5. definir le resultat attendu.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2771 | type: procedure>
+Objectif: organiser un dossier.
+Methode: 1. rassembler les informations utiles. 2. demander un retour court. 3. corriger une chose a la fois. 4. relire avec un objectif precis. 5. supprimer les details secondaires.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2772 | type: style>
+Consigne: Redige un message direct pour expliquer une erreur.
+Reponse: Bonjour, je vous ecris pour expliquer une erreur. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2773 | type: explication>
+Sujet: la patience.
+La patience consiste a avancer sans confondre lenteur et echec. Elle transforme un obstacle en suite de petites etapes. On peut le voir comme un plan avant un trajet. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2774 | type: recit court>
+Dans la bibliotheque, Sofia posa son plan sur la table. Son objectif etait de organiser ses notes, mais le temps manquait. Au lieu de tout refaire, Sofia a recommence avec un exemple plus petit. Cette decision a change le rythme du travail. Le resultat final etait simple et propre.
+
+<exemple 2775 | type: dialogue>
+Camille: Je veux mieux apprendre un concept technique.
+Nora: Explique-le avec tes mots, code un exemple simple, puis note ce qui reste flou.
+Camille: Et si je n ai pas assez de temps ?
+Nora: Note ta decision avant de changer de methode.
+Camille: Donc je dois rendre la situation plus concrete.
+Nora: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2776 | type: planification>
+Situation: Jules doit organiser ses notes avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2777 | type: explication>
+Sujet: une hypothese.
+Une hypothese est une proposition que l on accepte provisoirement pour la tester. Elle doit pouvoir etre contredite par les faits. On peut le voir comme un brouillon avant un texte final. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2778 | type: explication>
+Sujet: une hypothese.
+Une hypothese est une proposition que l on accepte provisoirement pour la tester. Elle doit pouvoir etre contredite par les faits. On peut le voir comme une carte qui simplifie un territoire. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2779 | type: reformulation>
+Phrase initiale: Le message est trop long et manque de structure.
+Version plus claire: Le message est dense; il gagnerait a etre separe en idees courtes.
+
+<exemple 2780 | type: reformulation>
+Phrase initiale: Le message est trop long et manque de structure.
+Version plus claire: Le message est dense; il gagnerait a etre separe en idees courtes.
+
+<exemple 2781 | type: procedure>
+Objectif: presenter une idee.
+Methode: 1. definir le resultat attendu. 2. rassembler les informations utiles. 3. noter la prochaine action. 4. faire un premier brouillon. 5. verifier les contraintes.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2782 | type: dialogue>
+Adam: Je dois choisir entre deux idees de projet.
+Mila: Compare le temps disponible, les donnees necessaires, le niveau de risque et ce que tu veux apprendre.
+Adam: Et si je n ai pas assez de temps ?
+Mila: Si tu bloques, explique le probleme a voix haute.
+Adam: Donc je dois rendre la situation plus concrete.
+Mila: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2783 | type: procedure>
+Objectif: ecrire un email.
+Methode: 1. rassembler les informations utiles. 2. corriger une chose a la fois. 3. demander un retour court. 4. supprimer les details secondaires. 5. noter la prochaine action.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2784 | type: question reponse>
+Question: Pourquoi faut-il tester sur validation ?
+Reponse: Pour mesurer le comportement sur des exemples qui n ont pas servi a ajuster les poids.
+
+<exemple 2785 | type: planification>
+Situation: Nora doit planifier sa journee avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2786 | type: dialogue>
+Nina: Je dois envoyer un mail pour demander un delai.
+Amina: Explique la raison brièvement, propose une nouvelle date, et remercie la personne.
+Nina: Et si je n ai pas assez de temps ?
+Amina: Note ta decision avant de changer de methode.
+Nina: Donc je dois rendre la situation plus concrete.
+Amina: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2787 | type: question reponse>
+Question: Que signifie overfitting ?
+Reponse: Le modele memorise trop les donnees d entrainement et generalise mal.
+
+<exemple 2788 | type: resume>
+Texte source: Eliott voulait organiser ses notes. Dans le petit cafe, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Eliott a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2789 | type: reformulation>
+Phrase initiale: Le message est trop long et manque de structure.
+Version plus claire: Le message est dense; il gagnerait a etre separe en idees courtes.
+
+<exemple 2790 | type: procedure>
+Objectif: presenter une idee.
+Methode: 1. definir le resultat attendu. 2. rassembler les informations utiles. 3. supprimer les details secondaires. 4. demander un retour court. 5. faire un premier brouillon.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2791 | type: raisonnement simple>
+Probleme: Une personne lit 11 pages le matin et 10 pages le soir pendant 1 jours.
+Raisonnement: Chaque jour, elle lit 21 pages. En 1 jours, elle lit 21 pages.
+Reponse: 21 pages.
+
+<exemple 2792 | type: procedure>
+Objectif: organiser un dossier.
+Methode: 1. verifier les contraintes. 2. rassembler les informations utiles. 3. corriger une chose a la fois. 4. noter la prochaine action. 5. definir le resultat attendu.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2793 | type: style>
+Consigne: Redige un message clair pour refuser poliment.
+Reponse: Bonjour, je vous ecris pour refuser poliment. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2794 | type: style>
+Consigne: Redige un message direct pour annoncer un retard.
+Reponse: Bonjour, je vous ecris pour annoncer un retard. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2795 | type: resume>
+Texte source: Adam voulait preparer un exposé. Dans le gare, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Adam a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2796 | type: resume>
+Texte source: Lea voulait corriger une erreur. Dans le gare, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Lea a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2797 | type: procedure>
+Objectif: preparer une revision.
+Methode: 1. verifier les contraintes. 2. corriger une chose a la fois. 3. rassembler les informations utiles. 4. definir le resultat attendu. 5. supprimer les details secondaires.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2798 | type: style>
+Consigne: Redige un message simple pour proposer une reunion.
+Reponse: Bonjour, je vous ecris pour proposer une reunion. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2799 | type: planification>
+Situation: Sofia doit terminer un devoir avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2800 | type: question reponse>
+Question: Pourquoi commencer petit ?
+Reponse: Parce qu un petit systeme est plus facile a comprendre, a corriger et a faire tourner sur CPU.
+
+<exemple 2801 | type: reformulation>
+Phrase initiale: La decision doit etre expliquee avec des criteres simples.
+Version plus claire: La decision sera plus solide si elle repose sur trois criteres explicites.
+
+<exemple 2802 | type: explication>
+Sujet: un compromis.
+Un compromis choisit un equilibre entre plusieurs contraintes. Il ne donne pas tout, mais il rend une decision possible. On peut le voir comme une carte qui simplifie un territoire. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2803 | type: dialogue>
+Tom: Je ne comprends pas pourquoi mon programme donne une erreur.
+Mila: Lis le message d erreur, isole la ligne concerne, puis teste un exemple minimal.
+Tom: Et si je n ai pas assez de temps ?
+Mila: Garde une trace de ce que tu as essaye.
+Tom: Donc je dois rendre la situation plus concrete.
+Mila: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2804 | type: question reponse>
+Question: Que signifie overfitting ?
+Reponse: Le modele memorise trop les donnees d entrainement et generalise mal.
+
+<exemple 2805 | type: question reponse>
+Question: Pourquoi noter les experiences ?
+Reponse: Sans notes, il devient difficile de savoir quel changement a produit quel resultat.
+
+<exemple 2806 | type: reformulation>
+Phrase initiale: Le resultat semble correct mais il faut verifier les donnees.
+Version plus claire: Le resultat semble correct mais la prochaine etape consiste a controler les donnees.
+
+<exemple 2807 | type: raisonnement simple>
+Probleme: Une personne lit 3 pages le matin et 11 pages le soir pendant 7 jours.
+Raisonnement: Chaque jour, elle lit 14 pages. En 7 jours, elle lit 98 pages.
+Reponse: 98 pages.
+
+<exemple 2808 | type: question reponse>
+Question: Pourquoi commencer petit ?
+Reponse: Parce qu un petit systeme est plus facile a comprendre, a corriger et a faire tourner sur CPU.
+
+<exemple 2809 | type: raisonnement simple>
+Probleme: Une personne lit 7 pages le matin et 7 pages le soir pendant 2 jours.
+Raisonnement: Chaque jour, elle lit 14 pages. En 2 jours, elle lit 28 pages.
+Reponse: 28 pages.
+
+<exemple 2810 | type: planification>
+Situation: Samir doit preparer un exposé avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2811 | type: style>
+Consigne: Redige un message simple pour refuser poliment.
+Reponse: Bonjour, je vous ecris pour refuser poliment. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2812 | type: question reponse>
+Question: Que faire si la loss ne baisse pas ?
+Reponse: Verifier les donnees, le decalage des cibles, le learning rate et les formes de tenseurs.
+
+<exemple 2813 | type: raisonnement simple>
+Probleme: Une personne lit 12 pages le matin et 10 pages le soir pendant 6 jours.
+Raisonnement: Chaque jour, elle lit 22 pages. En 6 jours, elle lit 132 pages.
+Reponse: 132 pages.
+
+<exemple 2814 | type: question reponse>
+Question: Pourquoi faut-il tester sur validation ?
+Reponse: Pour mesurer le comportement sur des exemples qui n ont pas servi a ajuster les poids.
+
+<exemple 2815 | type: dialogue>
+Samir: Je dois choisir entre deux idees de projet.
+Camille: Compare le temps disponible, les donnees necessaires, le niveau de risque et ce que tu veux apprendre.
+Samir: Et si je n ai pas assez de temps ?
+Camille: Garde une trace de ce que tu as essaye.
+Samir: Donc je dois rendre la situation plus concrete.
+Camille: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2816 | type: procedure>
+Objectif: preparer une revision.
+Methode: 1. faire un premier brouillon. 2. rassembler les informations utiles. 3. corriger une chose a la fois. 4. relire avec un objectif precis. 5. supprimer les details secondaires.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2817 | type: resume>
+Texte source: Lea voulait corriger une erreur. Dans le appartement, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Lea a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2818 | type: recit court>
+Dans la bibliotheque, Amina posa son livre sur la table. Son objectif etait de comprendre un probleme, mais la premiere idee semblait trop large. Au lieu de tout refaire, Amina a recommence avec un exemple plus petit. Cette decision a change le rythme du travail. La prochaine etape est apparue naturellement.
+
+<exemple 2819 | type: explication>
+Sujet: la patience.
+La patience consiste a avancer sans confondre lenteur et echec. Elle transforme un obstacle en suite de petites etapes. On peut le voir comme une carte qui simplifie un territoire. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2820 | type: reformulation>
+Phrase initiale: Le planning est ambitieux et doit etre reduit.
+Version plus claire: Le planning est ambitieux et doit etre ajuste pour rester realiste.
+
+<exemple 2821 | type: explication>
+Sujet: une hypothese.
+Une hypothese est une proposition que l on accepte provisoirement pour la tester. Elle doit pouvoir etre contredite par les faits. On peut le voir comme un plan avant un trajet. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2822 | type: style>
+Consigne: Redige un message simple pour donner un retour.
+Reponse: Bonjour, je vous ecris pour donner un retour. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2823 | type: raisonnement simple>
+Probleme: Une personne lit 12 pages le matin et 3 pages le soir pendant 7 jours.
+Raisonnement: Chaque jour, elle lit 15 pages. En 7 jours, elle lit 105 pages.
+Reponse: 105 pages.
+
+<exemple 2824 | type: question reponse>
+Question: Que faire si la loss ne baisse pas ?
+Reponse: Verifier les donnees, le decalage des cibles, le learning rate et les formes de tenseurs.
+
+<exemple 2825 | type: resume>
+Texte source: Iris voulait preparer un exposé. Dans le gare, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Iris a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2826 | type: planification>
+Situation: Nina doit preparer un exposé avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2827 | type: reformulation>
+Phrase initiale: La premiere version fonctionne, pourtant elle reste difficile a relire.
+Version plus claire: La premiere version fonctionne, mais une simplification rendra le code plus maintenable.
+
+<exemple 2828 | type: dialogue>
+Adam: Je ne comprends pas pourquoi mon programme donne une erreur.
+Noe: Lis le message d erreur, isole la ligne concerne, puis teste un exemple minimal.
+Adam: Et si je n ai pas assez de temps ?
+Noe: Si tu bloques, explique le probleme a voix haute.
+Adam: Donc je dois rendre la situation plus concrete.
+Noe: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2829 | type: raisonnement simple>
+Probleme: Une personne lit 8 pages le matin et 5 pages le soir pendant 1 jours.
+Raisonnement: Chaque jour, elle lit 13 pages. En 1 jours, elle lit 13 pages.
+Reponse: 13 pages.
+
+<exemple 2830 | type: reformulation>
+Phrase initiale: Le message est trop long et manque de structure.
+Version plus claire: Le message est dense; il gagnerait a etre separe en idees courtes.
+
+<exemple 2831 | type: raisonnement simple>
+Probleme: Une personne lit 2 pages le matin et 9 pages le soir pendant 5 jours.
+Raisonnement: Chaque jour, elle lit 11 pages. En 5 jours, elle lit 55 pages.
+Reponse: 55 pages.
+
+<exemple 2832 | type: procedure>
+Objectif: comparer deux methodes.
+Methode: 1. demander un retour court. 2. definir le resultat attendu. 3. verifier les contraintes. 4. noter la prochaine action. 5. corriger une chose a la fois.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2833 | type: resume>
+Texte source: Nora voulait apprendre une methode. Dans le atelier, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Nora a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2834 | type: dialogue>
+Sofia: Je dois choisir entre deux idees de projet.
+Jules: Compare le temps disponible, les donnees necessaires, le niveau de risque et ce que tu veux apprendre.
+Sofia: Et si je n ai pas assez de temps ?
+Jules: Si tu bloques, explique le probleme a voix haute.
+Sofia: Donc je dois rendre la situation plus concrete.
+Jules: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2835 | type: resume>
+Texte source: Jules voulait corriger une erreur. Dans le jardin public, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Jules a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2836 | type: style>
+Consigne: Redige un message professionnel pour proposer une reunion.
+Reponse: Bonjour, je vous ecris pour proposer une reunion. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2837 | type: raisonnement simple>
+Probleme: Une personne lit 2 pages le matin et 8 pages le soir pendant 5 jours.
+Raisonnement: Chaque jour, elle lit 10 pages. En 5 jours, elle lit 50 pages.
+Reponse: 50 pages.
+
+<exemple 2838 | type: planification>
+Situation: Nina doit corriger une erreur avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2839 | type: resume>
+Texte source: Adam voulait comprendre un probleme. Dans le bibliotheque, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Adam a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2840 | type: recit court>
+Dans la petit cafe, Nora posa son ordinateur sur la table. Son objectif etait de resumer un texte, mais la premiere idee semblait trop large. Au lieu de tout refaire, Nora a pose une question simple. Cette decision a change le rythme du travail. La solution n etait pas parfaite, mais elle etait defendable.
+
+<exemple 2841 | type: dialogue>
+Iris: Je dois choisir entre deux idees de projet.
+Jules: Compare le temps disponible, les donnees necessaires, le niveau de risque et ce que tu veux apprendre.
+Iris: Et si je n ai pas assez de temps ?
+Jules: Commence par le plus petit test possible.
+Iris: Donc je dois rendre la situation plus concrete.
+Jules: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2842 | type: recit court>
+Dans la bibliotheque, Ines posa son ordinateur sur la table. Son objectif etait de preparer un exposé, mais un detail ne collait pas. Au lieu de tout refaire, Ines a relu ses notes. Cette decision a change le rythme du travail. La prochaine etape est apparue naturellement.
+
+<exemple 2843 | type: resume>
+Texte source: Camille voulait organiser ses notes. Dans le salle de classe, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Camille a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2844 | type: procedure>
+Objectif: organiser un dossier.
+Methode: 1. corriger une chose a la fois. 2. rassembler les informations utiles. 3. noter la prochaine action. 4. supprimer les details secondaires. 5. demander un retour court.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2845 | type: raisonnement simple>
+Probleme: Une personne lit 8 pages le matin et 12 pages le soir pendant 8 jours.
+Raisonnement: Chaque jour, elle lit 20 pages. En 8 jours, elle lit 160 pages.
+Reponse: 160 pages.
+
+<exemple 2846 | type: dialogue>
+Noe: Je veux resumer un article.
+Tom: Identifie la these, les arguments principaux, les limites et la conclusion.
+Noe: Et si je n ai pas assez de temps ?
+Tom: Garde une trace de ce que tu as essaye.
+Noe: Donc je dois rendre la situation plus concrete.
+Tom: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2847 | type: reformulation>
+Phrase initiale: Le resultat semble correct mais il faut verifier les donnees.
+Version plus claire: Le resultat semble correct mais la prochaine etape consiste a controler les donnees.
+
+<exemple 2848 | type: planification>
+Situation: Noe doit corriger une erreur avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2849 | type: reformulation>
+Phrase initiale: Le resultat semble correct mais il faut verifier les donnees.
+Version plus claire: Le resultat semble correct mais la prochaine etape consiste a controler les donnees.
+
+<exemple 2850 | type: dialogue>
+Jules: Je ne comprends pas pourquoi mon programme donne une erreur.
+Ines: Lis le message d erreur, isole la ligne concerne, puis teste un exemple minimal.
+Jules: Et si je n ai pas assez de temps ?
+Ines: Note ta decision avant de changer de methode.
+Jules: Donc je dois rendre la situation plus concrete.
+Ines: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2851 | type: dialogue>
+Mila: Je dois envoyer un mail pour demander un delai.
+Noe: Explique la raison brièvement, propose une nouvelle date, et remercie la personne.
+Mila: Et si je n ai pas assez de temps ?
+Noe: Note ta decision avant de changer de methode.
+Mila: Donc je dois rendre la situation plus concrete.
+Noe: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2852 | type: recit court>
+Dans la bureau calme, Iris posa son cle USB sur la table. Son objectif etait de comprendre un probleme, mais la premiere idee semblait trop large. Au lieu de tout refaire, Iris a relu ses notes. Cette decision a change le rythme du travail. La prochaine etape est apparue naturellement.
+
+<exemple 2853 | type: explication>
+Sujet: la validation.
+La validation sert a verifier un resultat sur des exemples non utilises pour construire la solution. On peut le voir comme un brouillon avant un texte final. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2854 | type: planification>
+Situation: Lea doit terminer un devoir avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2855 | type: dialogue>
+Lea: Je dois choisir entre deux idees de projet.
+Adam: Compare le temps disponible, les donnees necessaires, le niveau de risque et ce que tu veux apprendre.
+Lea: Et si je n ai pas assez de temps ?
+Adam: Garde une trace de ce que tu as essaye.
+Lea: Donc je dois rendre la situation plus concrete.
+Adam: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2856 | type: planification>
+Situation: Iris doit planifier sa journee avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2857 | type: explication>
+Sujet: la patience.
+La patience consiste a avancer sans confondre lenteur et echec. Elle transforme un obstacle en suite de petites etapes. On peut le voir comme un brouillon avant un texte final. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2858 | type: question reponse>
+Question: Pourquoi commencer petit ?
+Reponse: Parce qu un petit systeme est plus facile a comprendre, a corriger et a faire tourner sur CPU.
+
+<exemple 2859 | type: reformulation>
+Phrase initiale: Le planning est ambitieux et doit etre reduit.
+Version plus claire: Le planning est ambitieux et doit etre ajuste pour rester realiste.
+
+<exemple 2860 | type: dialogue>
+Lea: Je dois envoyer un mail pour demander un delai.
+Noe: Explique la raison brièvement, propose une nouvelle date, et remercie la personne.
+Lea: Et si je n ai pas assez de temps ?
+Noe: Commence par le plus petit test possible.
+Lea: Donc je dois rendre la situation plus concrete.
+Noe: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2861 | type: explication>
+Sujet: la memoire.
+La memoire garde temporairement les informations utiles. Elle aide a relier une action presente a un contexte precedent. On peut le voir comme une carte qui simplifie un territoire. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2862 | type: procedure>
+Objectif: preparer une revision.
+Methode: 1. definir le resultat attendu. 2. corriger une chose a la fois. 3. relire avec un objectif precis. 4. verifier les contraintes. 5. faire un premier brouillon.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2863 | type: resume>
+Texte source: Ines voulait terminer un devoir. Dans le atelier, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Ines a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2864 | type: dialogue>
+Jules: Je ne comprends pas pourquoi mon programme donne une erreur.
+Iris: Lis le message d erreur, isole la ligne concerne, puis teste un exemple minimal.
+Jules: Et si je n ai pas assez de temps ?
+Iris: Note ta decision avant de changer de methode.
+Jules: Donc je dois rendre la situation plus concrete.
+Iris: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2865 | type: question reponse>
+Question: Pourquoi noter les experiences ?
+Reponse: Sans notes, il devient difficile de savoir quel changement a produit quel resultat.
+
+<exemple 2866 | type: question reponse>
+Question: Pourquoi noter les experiences ?
+Reponse: Sans notes, il devient difficile de savoir quel changement a produit quel resultat.
+
+<exemple 2867 | type: resume>
+Texte source: Yanis voulait ecrire un message clair. Dans le bureau calme, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Yanis a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2868 | type: resume>
+Texte source: Adam voulait planifier sa journee. Dans le bibliotheque, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Adam a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2869 | type: question reponse>
+Question: Pourquoi commencer petit ?
+Reponse: Parce qu un petit systeme est plus facile a comprendre, a corriger et a faire tourner sur CPU.
+
+<exemple 2870 | type: reformulation>
+Phrase initiale: La decision doit etre expliquee avec des criteres simples.
+Version plus claire: La decision sera plus solide si elle repose sur trois criteres explicites.
+
+<exemple 2871 | type: question reponse>
+Question: Pourquoi commencer petit ?
+Reponse: Parce qu un petit systeme est plus facile a comprendre, a corriger et a faire tourner sur CPU.
+
+<exemple 2872 | type: raisonnement simple>
+Probleme: Une personne lit 6 pages le matin et 10 pages le soir pendant 8 jours.
+Raisonnement: Chaque jour, elle lit 16 pages. En 8 jours, elle lit 128 pages.
+Reponse: 128 pages.
+
+<exemple 2873 | type: style>
+Consigne: Redige un message chaleureux pour demander de l aide.
+Reponse: Bonjour, je vous ecris pour demander de l aide. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2874 | type: recit court>
+Dans la atelier, Noe posa son sac sur la table. Son objectif etait de corriger une erreur, mais le temps manquait. Au lieu de tout refaire, Noe a relu ses notes. Cette decision a change le rythme du travail. Le resultat final etait simple et propre.
+
+<exemple 2875 | type: reformulation>
+Phrase initiale: La decision doit etre expliquee avec des criteres simples.
+Version plus claire: La decision sera plus solide si elle repose sur trois criteres explicites.
+
+<exemple 2876 | type: dialogue>
+Adam: Je ne comprends pas pourquoi mon programme donne une erreur.
+Lea: Lis le message d erreur, isole la ligne concerne, puis teste un exemple minimal.
+Adam: Et si je n ai pas assez de temps ?
+Lea: Garde une trace de ce que tu as essaye.
+Adam: Donc je dois rendre la situation plus concrete.
+Lea: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2877 | type: question reponse>
+Question: Que signifie overfitting ?
+Reponse: Le modele memorise trop les donnees d entrainement et generalise mal.
+
+<exemple 2878 | type: dialogue>
+Noe: Je veux mieux apprendre un concept technique.
+Jules: Explique-le avec tes mots, code un exemple simple, puis note ce qui reste flou.
+Noe: Et si je n ai pas assez de temps ?
+Jules: Si tu bloques, explique le probleme a voix haute.
+Noe: Donc je dois rendre la situation plus concrete.
+Jules: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2879 | type: planification>
+Situation: Iris doit organiser ses notes avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2880 | type: explication>
+Sujet: la validation.
+La validation sert a verifier un resultat sur des exemples non utilises pour construire la solution. On peut le voir comme un brouillon avant un texte final. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2881 | type: raisonnement simple>
+Probleme: Une personne lit 6 pages le matin et 2 pages le soir pendant 2 jours.
+Raisonnement: Chaque jour, elle lit 8 pages. En 2 jours, elle lit 16 pages.
+Reponse: 16 pages.
+
+<exemple 2882 | type: procedure>
+Objectif: organiser un dossier.
+Methode: 1. corriger une chose a la fois. 2. verifier les contraintes. 3. demander un retour court. 4. relire avec un objectif precis. 5. rassembler les informations utiles.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2883 | type: procedure>
+Objectif: preparer une revision.
+Methode: 1. rassembler les informations utiles. 2. supprimer les details secondaires. 3. noter la prochaine action. 4. corriger une chose a la fois. 5. faire un premier brouillon.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2884 | type: procedure>
+Objectif: ecrire un email.
+Methode: 1. corriger une chose a la fois. 2. demander un retour court. 3. supprimer les details secondaires. 4. definir le resultat attendu. 5. rassembler les informations utiles.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2885 | type: reformulation>
+Phrase initiale: Le message est trop long et manque de structure.
+Version plus claire: Le message est dense; il gagnerait a etre separe en idees courtes.
+
+<exemple 2886 | type: procedure>
+Objectif: presenter une idee.
+Methode: 1. definir le resultat attendu. 2. relire avec un objectif precis. 3. faire un premier brouillon. 4. verifier les contraintes. 5. noter la prochaine action.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2887 | type: planification>
+Situation: Noe doit apprendre une methode avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2888 | type: dialogue>
+Yanis: Je dois envoyer un mail pour demander un delai.
+Sofia: Explique la raison brièvement, propose une nouvelle date, et remercie la personne.
+Yanis: Et si je n ai pas assez de temps ?
+Sofia: Si tu bloques, explique le probleme a voix haute.
+Yanis: Donc je dois rendre la situation plus concrete.
+Sofia: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2889 | type: explication>
+Sujet: un algorithme.
+Un algorithme est une suite d instructions qui transforme une entree en sortie. Sa qualite depend de sa clarte et de ses limites. On peut le voir comme une liste de courses avant le magasin. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2890 | type: dialogue>
+Adam: Je veux mieux apprendre un concept technique.
+Lea: Explique-le avec tes mots, code un exemple simple, puis note ce qui reste flou.
+Adam: Et si je n ai pas assez de temps ?
+Lea: Si tu bloques, explique le probleme a voix haute.
+Adam: Donc je dois rendre la situation plus concrete.
+Lea: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2891 | type: planification>
+Situation: Nina doit resumer un texte avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2892 | type: style>
+Consigne: Redige un message simple pour donner un retour.
+Reponse: Bonjour, je vous ecris pour donner un retour. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2893 | type: planification>
+Situation: Ines doit resumer un texte avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2894 | type: planification>
+Situation: Nora doit resumer un texte avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2895 | type: reformulation>
+Phrase initiale: Le resultat semble correct mais il faut verifier les donnees.
+Version plus claire: Le resultat semble correct mais la prochaine etape consiste a controler les donnees.
+
+<exemple 2896 | type: style>
+Consigne: Redige un message precis pour demander de l aide.
+Reponse: Bonjour, je vous ecris pour demander de l aide. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2897 | type: reformulation>
+Phrase initiale: Le planning est ambitieux et doit etre reduit.
+Version plus claire: Le planning est ambitieux et doit etre ajuste pour rester realiste.
+
+<exemple 2898 | type: recit court>
+Dans la jardin public, Lea posa son sac sur la table. Son objectif etait de organiser ses notes, mais un detail ne collait pas. Au lieu de tout refaire, Lea a compare deux solutions. Cette decision a change le rythme du travail. Le travail est devenu plus clair.
+
+<exemple 2899 | type: explication>
+Sujet: la precision.
+La precision reduit l ambiguite. Elle permet a deux personnes de parler du meme probleme sans deviner. On peut le voir comme un brouillon avant un texte final. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2900 | type: explication>
+Sujet: la patience.
+La patience consiste a avancer sans confondre lenteur et echec. Elle transforme un obstacle en suite de petites etapes. On peut le voir comme une liste de courses avant le magasin. L important est de savoir ce que le concept permet de faire, mais aussi ce qu il ne garantit pas.
+
+<exemple 2901 | type: question reponse>
+Question: Comment rendre une explication meilleure ?
+Reponse: Utiliser des phrases courtes, definir les termes, donner un exemple et indiquer les limites.
+
+<exemple 2902 | type: dialogue>
+Ines: Je veux mieux apprendre un concept technique.
+Eliott: Explique-le avec tes mots, code un exemple simple, puis note ce qui reste flou.
+Ines: Et si je n ai pas assez de temps ?
+Eliott: Garde une trace de ce que tu as essaye.
+Ines: Donc je dois rendre la situation plus concrete.
+Eliott: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2903 | type: style>
+Consigne: Redige un message direct pour expliquer une erreur.
+Reponse: Bonjour, je vous ecris pour expliquer une erreur. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2904 | type: resume>
+Texte source: Amina voulait comparer deux options. Dans le jardin public, la personne a commence par une idee trop large. Apres avoir liste les contraintes, elle a garde seulement l action la plus importante et a reporte le reste.
+Resume: Amina a reduit une tache trop large en priorisant une seule action realiste.
+
+<exemple 2905 | type: question reponse>
+Question: Que faire si la loss ne baisse pas ?
+Reponse: Verifier les donnees, le decalage des cibles, le learning rate et les formes de tenseurs.
+
+<exemple 2906 | type: reformulation>
+Phrase initiale: La decision doit etre expliquee avec des criteres simples.
+Version plus claire: La decision sera plus solide si elle repose sur trois criteres explicites.
+
+<exemple 2907 | type: recit court>
+Dans la studio, Amina posa son ordinateur sur la table. Son objectif etait de planifier sa journee, mais la premiere idee semblait trop large. Au lieu de tout refaire, Amina a recommence avec un exemple plus petit. Cette decision a change le rythme du travail. La prochaine etape est apparue naturellement.
+
+<exemple 2908 | type: reformulation>
+Phrase initiale: Le message est trop long et manque de structure.
+Version plus claire: Le message est dense; il gagnerait a etre separe en idees courtes.
+
+<exemple 2909 | type: recit court>
+Dans la petit cafe, Nina posa son tableau blanc sur la table. Son objectif etait de organiser ses notes, mais le plan initial etait fragile. Au lieu de tout refaire, Nina a decoupe la tache en trois parties. Cette decision a change le rythme du travail. Le resultat final etait simple et propre.
+
+<exemple 2910 | type: style>
+Consigne: Redige un message direct pour expliquer une erreur.
+Reponse: Bonjour, je vous ecris pour expliquer une erreur. Je prefere etre transparent et aller directement a l essentiel. Voici la situation, la proposition, et la prochaine etape possible. Merci pour votre retour.
+
+<exemple 2911 | type: planification>
+Situation: Tom doit corriger une erreur avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2912 | type: reformulation>
+Phrase initiale: Le message est trop long et manque de structure.
+Version plus claire: Le message est dense; il gagnerait a etre separe en idees courtes.
+
+<exemple 2913 | type: planification>
+Situation: Yanis doit comprendre un probleme avant ce soir.
+Plan court: choisir le resultat minimal, bloquer trente minutes, produire une premiere version, puis relire seulement les points importants.
+Risque: vouloir tout ameliorer en meme temps.
+Solution: separer creation, verification et correction.
+
+<exemple 2914 | type: reformulation>
+Phrase initiale: Le planning est ambitieux et doit etre reduit.
+Version plus claire: Le planning est ambitieux et doit etre ajuste pour rester realiste.
+
+<exemple 2915 | type: dialogue>
+Yanis: Je dois choisir entre deux idees de projet.
+Noe: Compare le temps disponible, les donnees necessaires, le niveau de risque et ce que tu veux apprendre.
+Yanis: Et si je n ai pas assez de temps ?
+Noe: Commence par le plus petit test possible.
+Yanis: Donc je dois rendre la situation plus concrete.
+Noe: Oui, une action precise vaut mieux qu une intention vague.
+
+<exemple 2916 | type: question reponse>
+Question: Que faire si la loss ne baisse pas ?
+Reponse: Verifier les donnees, le decalage des cibles, le learning rate et les formes de tenseurs.
+
+<exemple 2917 | type: recit court>
+Dans la salle de classe, Yanis posa son lampe sur la table. Son objectif etait de resumer un texte, mais un detail ne collait pas. Au lieu de tout refaire, Yanis a recommence avec un exemple plus petit. Cette decision a change le rythme du travail. Le resultat final etait simple et propre.
+
+<exemple 2918 | type: procedure>
+Objectif: ecrire un email.
+Methode: 1. verifier les contraintes. 2. supprimer les details secondaires. 3. relire avec un objectif precis. 4. rassembler les informations utiles. 5. faire un premier brouillon.
+Cette procedure fonctionne parce qu elle transforme une tache generale en actions observables.
+
+<exemple 2919 | type: raisonnement simple>
+Probleme: Une personne lit 3 pages le matin et 6 pages le soir pendant 4 jours.
+Raisonnement: Chaque jour, elle lit 9 pages. En 4 jours, elle lit 36 pages.
+Reponse: 36 pages.
+
+<exemple 2920 | type: recit court>
+Dans la appartement, Nina posa son sac sur la table. Son objectif etait de planifier sa journee, mais la premiere idee semblait trop large. Au lieu de tout refaire, Nina a compare deux solutions. Cette decision a change le rythme du travail. Le travail est devenu plus clair.

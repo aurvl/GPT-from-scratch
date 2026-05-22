@@ -1,0 +1,4 @@
+.ai-memory/
+.vscode/
+__pycache__/
+models/*.pth
